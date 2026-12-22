@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600" role="img" aria-labelledby="title desc">
+  <title id="title">Galih Ramadhan — Futuristic Developer Portrait</title>
+  <desc id="desc">Ilustrasi potret minimalis futuristik Galih Ramadhan dengan palet hitam, merah crimson, dan putih.</desc>
+  <defs>
+    <radialGradient id="bgGlow" cx="50%" cy="42%" r="60%">
+      <stop offset="0%" stop-color="#2a0a12" />
+      <stop offset="55%" stop-color="#0d0d12" />
+      <stop offset="100%" stop-color="#060608" />
+    </radialGradient>
+    <radialGradient id="redRim" cx="78%" cy="32%" r="55%">
+      <stop offset="0%" stop-color="#ef4444" stop-opacity="0.45" />
+      <stop offset="60%" stop-color="#e11d48" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#000000" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="jacketGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1c1c24" />
+      <stop offset="55%" stop-color="#111116" />
+      <stop offset="100%" stop-color="#09090c" />
+    </linearGradient>
+    <linearGradient id="shirtGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#16161d" />
+      <stop offset="100%" stop-color="#0a0a0e" />
+    </linearGradient>
+    <linearGradient id="skinGrad" x1="25%" y1="10%" x2="80%" y2="95%">
+      <stop offset="0%" stop-color="#e6e6eb" />
+      <stop offset="45%" stop-color="#b8b8c4" />
+      <stop offset="100%" stop-color="#52525b" />
+    </linearGradient>
+    <linearGradient id="rimStroke" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.65" />
+      <stop offset="50%" stop-color="#ef4444" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#e11d48" stop-opacity="0.15" />
+    </linearGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  <!-- Studio Obsidian Backdrop -->
+  <rect width="600" height="600" fill="url(#bgGlow)" />
+  <rect width="600" height="600" fill="url(#grid)" />
+  <rect width="600" height="600" fill="url(#redRim)" />
+
+  <!-- Subtle Futuristic Telemetry Rings -->
+  <circle cx="300" cy="295" r="225" fill="none" stroke="#ffffff" stroke-opacity="0.06" stroke-width="1" stroke-dasharray="6 10" />
+  <circle cx="300" cy="295" r="190" fill="none" stroke="#ef4444" stroke-opacity="0.22" stroke-width="1.2" stroke-dasharray="90 25 18 30" />
+  <path d="M 85 170 L 110 170 M 97 158 L 97 182" stroke="#ef4444" stroke-opacity="0.55" stroke-width="1.5" />
+  <path d="M 490 430 L 515 430 M 502 418 L 502 442" stroke="#ffffff" stroke-opacity="0.25" stroke-width="1.5" />
+
+  <!-- Ambient Halo Behind Head -->
+  <circle cx="300" cy="235" r="115" fill="#e11d48" fill-opacity="0.1" />
+
+  <!-- Shoulders & Tech Jacket Silhouette -->
+  <path d="M 105 600 C 115 470, 165 415, 240 398 L 360 398 C 435 415, 485 470, 495 600 Z" fill="url(#jacketGrad)" stroke="url(#rimStroke)" stroke-width="1.5" />
+
+  <!-- Inner Collar & Shirt -->
+  <path d="M 235 402 L 300 492 L 365 402 L 338 386 L 262 386 Z" fill="url(#shirtGrad)" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1" />
+  <!-- Crimson Tech Zipper / Accent Seam -->
+  <line x1="300" y1="490" x2="300" y2="600" stroke="#ef4444" stroke-width="2" stroke-opacity="0.85" />
+  <path d="M 225 408 L 280 510 M 375 408 L 320 510" fill="none" stroke="#ffffff" stroke-opacity="0.16" stroke-width="1.5" />
+
+  <!-- Neck -->
+  <path d="M 264 335 L 264 404 C 264 422, 336 422, 336 404 L 336 335 Z" fill="#8f8f9b" />
+  <path d="M 264 345 C 285 370, 318 370, 336 345 L 336 335 L 264 335 Z" fill="#32323a" opacity="0.7" />
+
+  <!-- Ears -->
+  <ellipse cx="223" cy="260" rx="13" ry="24" fill="#9e9eaa" />
+  <ellipse cx="377" cy="260" rx="13" ry="24" fill="#c7c7d1" stroke="#ef4444" stroke-opacity="0.4" stroke-width="1.2" />
+
+  <!-- Head & Jawline (Clean Modern Editorial Silhouette) -->
+  <path d="M 226 218 C 226 164, 374 164, 374 218 L 372 276 C 370 322, 336 358, 300 362 C 264 358, 230 322, 228 276 Z" fill="url(#skinGrad)" stroke="url(#rimStroke)" stroke-width="1.4" />
+
+  <!-- Styled Modern Hair -->
+  <path d="M 218 242 C 212 184, 240 132, 304 130 C 358 128, 388 172, 382 242 C 378 214, 366 192, 344 185 C 322 178, 286 184, 258 192 C 238 198, 224 218, 218 242 Z" fill="#0e0e13" stroke="#ffffff" stroke-opacity="0.22" stroke-width="1.2" />
+  <path d="M 254 148 C 292 134, 340 138, 366 168" fill="none" stroke="#ef4444" stroke-opacity="0.55" stroke-width="1.8" stroke-linecap="round" />
+
+  <!-- Minimalist Tech Eyewear / Sharp Brow & Eyes -->
+  <path d="M 250 232 Q 268 225 284 232" fill="none" stroke="#18181b" stroke-width="4" stroke-linecap="round" />
+  <path d="M 316 232 Q 332 225 350 232" fill="none" stroke="#18181b" stroke-width="4" stroke-linecap="round" />
+
+  <!-- Sleek Minimalist Glasses Frame -->
+  <rect x="242" y="238" width="48" height="28" rx="7" fill="#ffffff" fill-opacity="0.06" stroke="#18181b" stroke-width="3" />
+  <rect x="310" y="238" width="48" height="28" rx="7" fill="#ffffff" fill-opacity="0.06" stroke="#18181b" stroke-width="3" />
+  <line x1="290" y1="248" x2="310" y2="248" stroke="#18181b" stroke-width="3" />
+  <!-- Crimson Lens Reflection -->
+  <line x1="249" y1="244" x2="262" y2="258" stroke="#ef4444" stroke-opacity="0.5" stroke-width="1.5" stroke-linecap="round" />
+  <line x1="317" y1="244" x2="330" y2="258" stroke="#ef4444" stroke-opacity="0.5" stroke-width="1.5" stroke-linecap="round" />
+
+  <!-- Eyes -->
+  <circle cx="266" cy="252" r="4.2" fill="#09090b" />
+  <circle cx="334" cy="252" r="4.2" fill="#09090b" />
+  <circle cx="267.5" cy="250.5" r="1.4" fill="#ffffff" />
+  <circle cx="335.5" cy="250.5" r="1.4" fill="#ffffff" />
+
+  <!-- Subtle Nose & Confident Slight Smile -->
+  <path d="M 300 250 L 296 286 L 306 288" fill="none" stroke="#52525b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 282 313 Q 300 323 320 311" fill="none" stroke="#27272a" stroke-width="3" stroke-linecap="round" />
+
+  <!-- Futuristic Chest Badge -->
+  <g transform="translate(352, 472)">
+    <rect x="0" y="0" width="56" height="22" rx="4" fill="#09090c" stroke="#ef4444" stroke-opacity="0.6" stroke-width="1" />
+    <circle cx="11" cy="11" r="3" fill="#ef4444" />
+    <line x1="20" y1="8" x2="46" y2="8" stroke="#ffffff" stroke-opacity="0.7" stroke-width="1.8" stroke-linecap="round" />
+    <line x1="20" y1="14" x2="38" y2="14" stroke="#ffffff" stroke-opacity="0.35" stroke-width="1.5" stroke-linecap="round" />
+  </g>
+</svg>
